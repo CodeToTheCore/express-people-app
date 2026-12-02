@@ -1,3 +1,5 @@
+![express-people-app banner](docs/banner.png)
+
 # Express People App
 
 A RESTful CRUD API for managing people, built with Express and PostgreSQL. Built during the Pursuit Fellowship (November–December 2024) to practice routing, controllers, and database queries.
